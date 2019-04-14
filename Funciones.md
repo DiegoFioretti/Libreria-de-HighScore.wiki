@@ -1,10 +1,10 @@
-### void NuevoScore(string name, int score)
+### void NewScore(string name, int score)
 Permite ingresar un nuevo valor a la lista de HighScores, este debe recibir un string _name_ junto con un int _score_.
 
-### void EliminarScoreByName(string name)
+### void DeleteScoreByName(string name)
 Permite eliminar un score junto a su nombre de la lista en base al string _name_ proveido. En caso de que no exista el nombre devolverá un string que lo notifique.
 
-### void EliminarScoreByPosition(int position)
+### void DeleteScoreByPosition(int position)
 Permite eliminar un score junto a su nombre de la lista en base a al int _position_, siendo este una posición en la lista. En caso de que no exista la posición devolverá un mensaje por consola que lo notifique. 
 
 ### void GetScore(string name)
